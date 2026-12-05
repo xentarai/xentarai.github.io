@@ -99,7 +99,7 @@
     <div class="container">
       <p class="section-eyebrow" id="hero-eyebrow">Resuvia — Legal</p>
       <h1 class="section-title"><span class="gradient-text" id="hero-title">Terms of Use</span></h1>
-      <p class="page-hero-sub" id="hero-date">Effective Date: June 6, 2026 &nbsp;·&nbsp; Last Updated: December 1, 2026</p>
+      <p class="page-hero-sub" id="hero-date">Effective Date: June 6, 2026 &nbsp;·&nbsp; Last Updated: December 5, 2026</p>
       <div class="lang-toggle-wrap" role="group" aria-label="Language selector">
         <button id="btn-en" class="lang-btn lang-active" onclick="setLang('en')" aria-pressed="true">EN</button>
         <span class="lang-sep" aria-hidden="true">|</span>
@@ -151,7 +151,7 @@
         <p>You may use a limited subset of the App's features as an anonymous Guest without creating a registered account. Guest access is subject to the following restrictions:</p>
         <ul>
           <li>Guest access is subject to <strong>daily usage limits that we enforce server-side and may adjust</strong>, applied per device and per network to prevent abuse of the free tier</li>
-          <li>Data associated with Guest sessions is not persisted across sessions and may be lost</li>
+          <li>Guest data is kept only while the guest account is in use: it is deleted automatically after <strong>30 days of inactivity</strong>, and it may be lost if you sign out, remove the App, or delete your guest data, unless you first convert to a registered account</li>
           <li>Features requiring account verification (such as Pro subscription, résumé history, and document downloads) are not available to Guest users</li>
         </ul>
         <p>Converting a Guest session to a registered account links your session data to your new account and preserves your usage history where technically feasible.</p>
@@ -180,7 +180,8 @@
           <li>Job Matches (real job board listings with links) and the Application Tracker</li>
           <li><strong>History Vault</strong> — up to 20 résumé versions stored securely, with version compare</li>
           <li>Résumé Refine feature (shares the daily analysis quota)</li>
-          <li>AI-generated career Roadmap and up to <strong>10 guided Q&amp;A sessions</strong>, up to 1 generation per day</li>
+          <li>LinkedIn profile suggestions (headline, About section, skills and experience bullets; shares the daily analysis quota)</li>
+          <li>AI-generated career Roadmap with <strong>10 practice interview questions and suggested answers</strong>, up to 1 generation per day</li>
           <li>Resume Builder (import or build from scratch)</li>
           <li>Advertisements: full-screen interstitial ads at natural breaks (for example before an analysis result or around a download) and banner ads on some screens, served through Google AdMob and, from app version 1.7.0, Liftoff. Depending on your device region, ads may be off until you turn them on (for example in Canada and Brazil), and you can turn ads on or off in the App at any time. See Section 2.8 of the Privacy Policy</li>
           <li>Optional rewarded video advertisements that, when watched, grant bonus usage credits — one additional AI analysis (run with the Pro-tier AI model), one additional résumé download, and one additional career Roadmap generation (limited to 3 watches per day). Rewarded videos are available only while ads are on</li>
@@ -210,6 +211,8 @@
         <p><strong>Consumable purchases:</strong> In addition to the Pro subscription, the App offers one-time consumable purchases that add to your Free-tier quotas: a <strong>resume downloads pack</strong> (+5 downloads), an <strong>analyses pack</strong> (+3 analyses), and a <strong>cover letter downloads pack</strong> (+10 downloads). These are processed exclusively through the App Store or Play Store. Consumable purchases are non-refundable once the added quota has been credited to your account, except where a refund is required by applicable law or granted by Apple or Google.</p>
         <p><strong>Refunds:</strong> All refund requests for in-app purchases must be directed to Apple or Google. We do not have the ability to issue refunds directly. Please contact Apple Support (reportaproblem.apple.com) or Google Play Support for refund assistance.</p>
         <p><strong>Cancellation:</strong> You may cancel your Pro subscription at any time through your Apple ID or Google account subscription settings. Cancellation takes effect at the end of the current billing period; you retain Pro access until then.</p>
+        <p><strong>Automatic renewal:</strong> Pro is an auto-renewing subscription. Your Apple or Google account is charged the price shown at purchase for each billing period (monthly or annual), and the subscription renews automatically at the then-current price unless you cancel at least <strong>24 hours before the end of the current period</strong>. If an introductory offer or free trial is shown at purchase, it converts to the regular price at the end of the offer unless you cancel at least 24 hours before it ends. To manage or cancel: on iOS, open <em>Settings → [your name] → Subscriptions</em>; on Android, open the <em>Google Play Store → Profile → Payments &amp; subscriptions → Subscriptions</em>. Deleting the App or your Resuvia account does <strong>not</strong> cancel a store subscription.</p>
+        <p><strong>Right of withdrawal (EU, EEA, UK and other consumers):</strong> Purchases are sold to you by Apple or Google. Any statutory right to withdraw from a distance contract (for example, the 14-day right under EU or UK consumer law), and any refund that follows from it, is exercised through Apple or Google under their terms. Nothing in these Terms limits that right.</p>
         <p><strong>Subscription verification:</strong> We verify your subscription status by validating a receipt token provided by Apple or Google. Your Apple ID or Google account is linked to your Resuvia account for this purpose. We do not receive your billing details.</p>
 
         <h2>9. AI-Generated Content — Disclaimer</h2>
@@ -262,8 +265,8 @@
 
         <h2>12. Job Description URL Scraping</h2>
         <p>The App may retrieve job description text from URLs you provide using a multi-layer scraping approach. By submitting a job posting URL, you represent that your use of that URL complies with the terms of service of the website from which it originates. We are not responsible for the accuracy or completeness of job description content retrieved from third-party websites.</p>
-        <p>URL scraping is subject to a daily quota: <strong>10 URL scrapes per day</strong> for Free tier users and <strong>50 URL scrapes per day</strong> for Pro subscribers. You can avoid URL scraping entirely by pasting the job description text directly into the App.</p>
-        <p>The Job Matches feature retrieves listings from third-party job search providers (<strong>Adzuna</strong> and <strong>Jooble</strong>) via our backend. These searches are subject to a separate daily quota: <strong>15 job searches per day</strong> for Free tier users and <strong>60 job searches per day</strong> for Pro subscribers. This quota applies per account, resets at midnight UTC, and is enforced server-side. Job listings are provided by third-party boards; we do not guarantee the accuracy, availability, or completeness of any listing, and we are not a party to any application process you initiate through them.</p>
+        <p>The App first tries to retrieve the job description on your device. For Pro subscribers, if that fails, our backend may retrieve it through a paid scraping service, subject to a daily quota of <strong>50 server-side retrievals per day</strong> (a lower limit applies to any server-side retrieval for Free tier accounts). You can avoid URL scraping entirely by pasting the job description text directly into the App.</p>
+        <p>The Job Matches feature retrieves listings from third-party job search providers (<strong>Adzuna</strong> and <strong>Jooble</strong> via our backend, and <strong>The Muse</strong>, <strong>Arbeitnow</strong>, <strong>Remotive</strong> and <strong>Himalayas</strong> directly from your device). These searches are subject to a separate daily quota: <strong>15 job searches per day</strong> for Free tier users and <strong>60 job searches per day</strong> for Pro subscribers. This quota applies per account, resets at midnight UTC, and is enforced server-side. Job listings are provided by third-party boards; we do not guarantee the accuracy, availability, or completeness of any listing, and we are not a party to any application process you initiate through them.</p>
 
         <h2>13. Intellectual Property</h2>
         <p>The App, including its design, code, graphics, branding, and all content we create or compile (excluding your User Content and third-party content), is owned by or licenced to XentarAI Inc. and is protected by Canadian and international intellectual property laws, including copyright, trademark, and trade secret law.</p>
@@ -288,7 +291,7 @@
           <li>You must delete the App from your devices</li>
           <li>Provisions of these Terms that by their nature should survive (including Sections 9, 10, 13, 18, 19, and 20) will continue to apply</li>
         </ul>
-        <p>You may terminate your account at any time by using the in-app account deletion feature (<em>Settings → Profile → Delete Account</em>) or via our <a href="./delete-account.html">web-based account deletion page</a>. Both methods require identity verification via OTP.</p>
+        <p>You may terminate your account at any time by using the in-app account deletion feature (<em>Settings → Profile → Delete Account</em>) or via our <a href="./delete-account.html">web-based account deletion page</a>. Deleting a registered account requires identity verification with a one-time code sent to your email. A Guest account has no email on file, so it can be deleted in the App without a code (<em>Settings → Account Preferences → Delete my guest data</em>).</p>
         <p>We will not be liable for any losses you suffer as a result of suspension or termination of your account in accordance with these Terms.</p>
 
         <h2>18. Disclaimers and Warranty Disclaimer</h2>
@@ -380,7 +383,7 @@
         <p>Vous pouvez utiliser un sous-ensemble limité des fonctionnalités de l'Application en tant qu'Invité anonyme sans créer de compte enregistré. L'accès Invité est soumis aux restrictions suivantes :</p>
         <ul>
           <li>L'accès Invité est soumis à des <strong>limites d'utilisation quotidiennes que nous appliquons côté serveur et que nous pouvons ajuster</strong>, appliquées par appareil et par réseau afin de prévenir l'utilisation abusive de l'offre gratuite</li>
-          <li>Les données associées aux sessions Invité ne sont pas conservées entre les sessions et peuvent être perdues</li>
+          <li>Les données Invité ne sont conservées que tant que le compte invité est utilisé : elles sont supprimées automatiquement après <strong>30 jours d'inactivité</strong>, et peuvent être perdues si vous vous déconnectez, supprimez l'Application ou supprimez vos données invité, à moins de convertir d'abord votre session en compte enregistré</li>
           <li>Les fonctionnalités nécessitant une vérification de compte (telles que l'abonnement Pro, l'historique des CV et les téléchargements de documents) ne sont pas disponibles pour les utilisateurs Invités</li>
         </ul>
         <p>La conversion d'une session Invité en compte enregistré lie vos données de session à votre nouveau compte et préserve votre historique d'utilisation dans la mesure du possible.</p>
@@ -409,7 +412,8 @@
           <li>Offres d'emploi correspondantes (annonces réelles avec liens) et Suivi des candidatures</li>
           <li><strong>Coffre-fort d'historique</strong> — jusqu'à 20 versions de CV stockées en toute sécurité, avec comparaison de versions</li>
           <li>Fonctionnalité de raffinement de CV (partage le quota quotidien d'analyse)</li>
-          <li>Feuille de route de carrière générée par IA et jusqu'à <strong>10 séances de Q&amp;R guidées</strong>, jusqu'à 1 génération par jour</li>
+          <li>Suggestions de profil LinkedIn (titre, section Infos, compétences et points d'expérience ; partage le quota quotidien d'analyse)</li>
+          <li>Feuille de route de carrière générée par IA avec <strong>10 questions d'entretien d'entraînement et des réponses suggérées</strong>, jusqu'à 1 génération par jour</li>
           <li>Générateur de CV (importation ou création à partir de zéro)</li>
           <li>Publicités : annonces interstitielles plein écran à des moments de transition (par exemple avant un résultat d'analyse ou autour d'un téléchargement) et bannières sur certains écrans, diffusées au moyen de Google AdMob et, à partir de la version 1.7.0 de l'application, de Liftoff. Selon la région de votre appareil, les publicités peuvent être désactivées jusqu'à ce que vous les activiez (par exemple au Canada et au Brésil), et vous pouvez les activer ou les désactiver dans l'Application à tout moment. Voir la section 2.8 de la Politique de confidentialité</li>
           <li>Publicités vidéo avec récompense facultatives qui, lorsqu'elles sont visionnées, accordent des crédits d'utilisation bonus — une analyse IA supplémentaire (exécutée avec le modèle d'IA du niveau Pro), un téléchargement de CV supplémentaire et une génération de Feuille de route supplémentaire (limitées à 3 par jour). Les vidéos avec récompense ne sont disponibles que lorsque les publicités sont activées</li>
@@ -439,6 +443,8 @@
         <p><strong>Achats consommables :</strong> En plus de l'abonnement Pro, l'Application propose des achats consommables à usage unique qui s'ajoutent à vos quotas du niveau gratuit : un <strong>lot de téléchargements de CV</strong> (+5 téléchargements), un <strong>lot d'analyses</strong> (+3 analyses) et un <strong>lot de téléchargements de lettres de présentation</strong> (+10 téléchargements). Ils sont traités exclusivement via l'App Store ou le Play Store. Les achats consommables ne sont pas remboursables une fois le quota crédité à votre compte, sauf lorsqu'un remboursement est requis par la loi applicable ou accordé par Apple ou Google.</p>
         <p><strong>Remboursements :</strong> Toute demande de remboursement d'achats intégrés doit être adressée à Apple ou Google. Nous n'avons pas la capacité d'effectuer des remboursements directement. Veuillez contacter le support Apple (reportaproblem.apple.com) ou le support Google Play.</p>
         <p><strong>Annulation :</strong> Vous pouvez annuler votre abonnement Pro à tout moment dans les paramètres d'abonnement de votre identifiant Apple ou compte Google. L'annulation prend effet à la fin de la période de facturation en cours ; vous conservez l'accès Pro jusqu'à cette date.</p>
+        <p><strong>Renouvellement automatique :</strong> Pro est un abonnement à renouvellement automatique. Votre compte Apple ou Google est débité du prix affiché lors de l'achat pour chaque période de facturation (mensuelle ou annuelle), et l'abonnement se renouvelle automatiquement au prix alors en vigueur, sauf si vous l'annulez au moins <strong>24 heures avant la fin de la période en cours</strong>. Si une offre de lancement ou un essai gratuit est affiché lors de l'achat, il passe au prix régulier à la fin de l'offre, sauf annulation au moins 24 heures avant sa fin. Pour gérer ou annuler : sur iOS, ouvrez <em>Réglages → [votre nom] → Abonnements</em> ; sur Android, ouvrez le <em>Google Play Store → Profil → Paiements et abonnements → Abonnements</em>. La suppression de l'Application ou de votre compte Resuvia <strong>n'annule pas</strong> un abonnement souscrit dans la boutique.</p>
+        <p><strong>Droit de rétractation (UE, EEE, Royaume-Uni et autres consommateurs) :</strong> Les achats vous sont vendus par Apple ou Google. Tout droit légal de rétractation d'un contrat à distance (par exemple, le délai de 14 jours prévu par le droit de la consommation de l'UE ou du Royaume-Uni), ainsi que tout remboursement qui en découle, s'exerce auprès d'Apple ou de Google selon leurs conditions. Rien dans les présentes Conditions ne limite ce droit.</p>
         <p><strong>Vérification de l'abonnement :</strong> Nous vérifions votre statut d'abonnement en validant un jeton de reçu fourni par Apple ou Google. Votre identifiant Apple ou compte Google est lié à votre compte Resuvia à cet effet. Nous ne recevons pas vos coordonnées de facturation.</p>
 
         <h2>9. Contenu généré par l'IA — Avertissement</h2>
@@ -491,8 +497,8 @@
 
         <h2>12. Extraction de descriptions de poste par URL</h2>
         <p>L'Application peut récupérer le texte des descriptions de poste à partir des URL que vous fournissez via une approche d'extraction à plusieurs niveaux. En soumettant l'URL d'une offre d'emploi, vous déclarez que votre utilisation de cette URL est conforme aux conditions d'utilisation du site web dont elle provient. Nous ne sommes pas responsables de l'exactitude ou de l'exhaustivité du contenu des descriptions de poste récupérées sur des sites tiers.</p>
-        <p>L'extraction par URL est soumise à un quota quotidien : <strong>10 extractions par jour</strong> pour les utilisateurs du niveau gratuit et <strong>50 extractions par jour</strong> pour les abonnés Pro. Vous pouvez éviter entièrement l'extraction par URL en collant directement le texte de la description de poste dans l'Application.</p>
-        <p>La fonctionnalité Offres d'emploi récupère des annonces auprès de fournisseurs tiers de recherche d'emploi (<strong>Adzuna</strong> et <strong>Jooble</strong>) via notre infrastructure. Ces recherches sont soumises à un quota quotidien distinct : <strong>15 recherches par jour</strong> pour les utilisateurs du niveau gratuit et <strong>60 recherches par jour</strong> pour les abonnés Pro. Ce quota s'applique par compte, se réinitialise à minuit UTC et est appliqué côté serveur. Les annonces provenant de tableaux d'offres tiers sont fournies à titre informatif ; nous ne garantissons pas leur exactitude, disponibilité ni exhaustivité, et nous ne sommes pas partie à tout processus de candidature que vous initiez via ces tableaux.</p>
+        <p>L'Application tente d'abord de récupérer la description de poste sur votre appareil. Pour les abonnés Pro, en cas d'échec, notre infrastructure peut la récupérer au moyen d'un service d'extraction payant, sous réserve d'un quota de <strong>50 récupérations côté serveur par jour</strong> (une limite inférieure s'applique à toute récupération côté serveur pour les comptes du niveau gratuit). Vous pouvez éviter entièrement l'extraction par URL en collant directement le texte de la description de poste dans l'Application.</p>
+        <p>La fonctionnalité Offres d'emploi récupère des annonces auprès de fournisseurs tiers de recherche d'emploi (<strong>Adzuna</strong> et <strong>Jooble</strong> via notre infrastructure, et <strong>The Muse</strong>, <strong>Arbeitnow</strong>, <strong>Remotive</strong> et <strong>Himalayas</strong> directement depuis votre appareil). Ces recherches sont soumises à un quota quotidien distinct : <strong>15 recherches par jour</strong> pour les utilisateurs du niveau gratuit et <strong>60 recherches par jour</strong> pour les abonnés Pro. Ce quota s'applique par compte, se réinitialise à minuit UTC et est appliqué côté serveur. Les annonces provenant de tableaux d'offres tiers sont fournies à titre informatif ; nous ne garantissons pas leur exactitude, disponibilité ni exhaustivité, et nous ne sommes pas partie à tout processus de candidature que vous initiez via ces tableaux.</p>
 
         <h2>13. Propriété intellectuelle</h2>
         <p>L'Application, notamment sa conception, son code, ses graphiques, son image de marque et tout le contenu que nous créons ou compilons (à l'exclusion de votre Contenu utilisateur et du contenu tiers), est détenu par XentarAI Inc. ou licencié à celle-ci, et est protégé par les lois canadiennes et internationales sur la propriété intellectuelle, notamment le droit d'auteur, les marques de commerce et le droit des secrets commerciaux.</p>
@@ -517,7 +523,7 @@
           <li>Vous devez supprimer l'Application de vos appareils</li>
           <li>Les dispositions des présentes Conditions qui, par leur nature, doivent survivre (notamment les sections 9, 10, 13, 18, 19 et 20) continuent de s'appliquer</li>
         </ul>
-        <p>Vous pouvez résilier votre compte à tout moment en utilisant la fonctionnalité de suppression de compte dans l'Application (<em>Paramètres → Profil → Supprimer le compte</em>) ou via notre <a href="./delete-account.html">page de suppression de compte en ligne</a>. Les deux méthodes nécessitent une vérification d'identité par OTP.</p>
+        <p>Vous pouvez résilier votre compte à tout moment en utilisant la fonctionnalité de suppression de compte dans l'Application (<em>Paramètres → Profil → Supprimer le compte</em>) ou via notre <a href="./delete-account.html">page de suppression de compte en ligne</a>. La suppression d'un compte enregistré nécessite une vérification d'identité au moyen d'un code à usage unique envoyé à votre adresse courriel. Un compte Invité n'ayant pas d'adresse courriel enregistrée, il peut être supprimé dans l'Application sans code (<em>Paramètres → Préférences du compte → Supprimer mes données d'invité</em>).</p>
         <p>Nous ne serons pas responsables des pertes que vous subissez à la suite de la suspension ou résiliation de votre compte conformément aux présentes Conditions.</p>
 
         <h2>18. Exclusions de garantie</h2>
@@ -600,8 +606,8 @@
     const FR_EYEBROW = 'Resuvia — Légal';
     const EN_HERO    = 'Terms of Use';
     const FR_HERO    = 'Conditions d’utilisation';
-    const EN_DATE    = 'Effective Date: June 6, 2026  ·  Last Updated: December 1, 2026';
-    const FR_DATE    = 'Date d’entrée en vigueur : 6 juin 2026  ·  Dernière mise à jour : 1er décembre 2026';
+    const EN_DATE    = 'Effective Date: June 6, 2026  ·  Last Updated: December 5, 2026';
+    const FR_DATE    = 'Date d’entrée en vigueur : 6 juin 2026  ·  Dernière mise à jour : 5 décembre 2026';
 
     function setLang(lang) {
       const isFr = lang === 'fr';
